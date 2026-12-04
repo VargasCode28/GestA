@@ -1,75 +1,107 @@
-# Nuxt Minimal Starter
+# GestA
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+GestA es un espacio personal de gestión para personas y pequeños negocios que necesitan organizar el trabajo diario sin repartir la información entre varias aplicaciones.
 
-## Setup
+## ¿Qué problema resuelve?
 
-Make sure to install dependencies:
+Reúne tareas, operaciones e aprendizaje de inglés en un solo sistema privado. Permite convertir pendientes dispersos en acciones concretas, controlar pedidos y entregas, vigilar inventario y practicar inglés orientado al trabajo en tecnología.
+
+## ¿Qué hace el sistema?
+
+### Gestión de tareas
+
+- Permite crear, editar, completar y eliminar tareas personales.
+- Clasifica tareas por prioridad y fecha límite.
+- Incluye filtros, ordenación y vista de calendario.
+- Permite importar archivos `.xlsx` o `.csv`, revisar los datos antes de guardarlos y descargar una planilla en Excel.
+- Puede utilizar Gemini para corregir títulos incompletos, sugerir prioridades y ordenar las tareas importadas.
+- Mantiene las tareas separadas por usuario.
+
+### Administración de operaciones
+
+- Registra pedidos, entregas e inventario.
+- Calcula automáticamente el neto, el IVA del 19 % y el total de cada pedido chileno.
+- Permite cambiar el estado de pedidos y entregas.
+- Asocia una entrega con un pedido cuando corresponde.
+- Muestra productos con existencias iguales o inferiores al mínimo configurado.
+- Presenta un resumen de pedidos activos, entregas pendientes y productos por reponer.
+
+### Aprendizaje de inglés
+
+- Ofrece lecciones de gramática y vocabulario para contextos profesionales de tecnología.
+- Permite marcar lecciones como aprendidas y consultar el progreso.
+- Guarda palabras y notas en un cuaderno personal de vocabulario.
+- Incluye conversaciones por texto o voz con un coach de IA llamado Alex para practicar situaciones de trabajo; el dictado y la lectura en voz alta dependen del navegador.
+- Corrige respuestas en inglés y ofrece una explicación breve en español.
+
+### Cuenta personal
+
+- Permite registrarse e iniciar sesión.
+- Protege las tareas y los datos de operaciones por usuario.
+- Permite cerrar la sesión desde el encabezado de la aplicación.
+
+## Tecnologías
+
+- Nuxt 4 y Vue 3
+- TypeScript
+- Pinia
+- PostgreSQL
+- Google Gemini
+- Papaparse y bibliotecas de lectura/exportación de Excel
+
+## Requisitos
+
+- Node.js y npm
+- PostgreSQL
+- Opcional: una clave de Google Gemini para las funciones de inteligencia artificial
+
+## Configuración
+
+### 1. Instalar dependencias
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
+### 2. Configurar PostgreSQL
 
-Start the development server on `http://localhost:3000`:
+Crea una base de datos vacía y configura `DATABASE_URL` en el archivo `.env` local y en el entorno del servidor. No incluyas la URL privada de conexión en el repositorio. La aplicación no contiene una URL de base de datos predeterminada.
+
+Al iniciar Nuxt, el servidor crea automáticamente las tablas necesarias para usuarios, sesiones, tareas, pedidos, entregas e inventario.
+
+### 3. Configurar Gemini
+
+Crea una clave en [Google AI Studio](https://aistudio.google.com/apikey) y agrégala al archivo `.env`:
+
+```text
+GEMINI_API_KEY=TU_CLAVE
+```
+
+También se acepta `NUXT_GEMINI_API_KEY`. La clave se utiliza únicamente en el servidor.
+
+Las funciones sin IA siguen disponibles aunque no exista una clave; en ese caso, las funciones que dependen de Gemini no podrán generar respuestas.
+
+No incluyas contraseñas, datos personales ni información sensible de clientes al usar el asistente.
+
+## Ejecutar el proyecto
+
+### Desarrollo
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+La aplicación estará disponible en `http://localhost:3000`.
 
-Build the application for production:
+### Producción
 
 ```bash
-# npm
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+npm run preview
 ```
 
-Locally preview production build:
+También puedes generar una salida estática con:
 
 ```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
+npm run generate
 ```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.

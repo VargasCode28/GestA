@@ -1,6 +1,18 @@
+
+
 <template>
-  <div>
+  <div :class="{ 'intro-finished': introFinished }">
     <NuxtRouteAnnouncer />
-    <NuxtWelcome />
+    <NuxtPage />
+    <GeminiAssistant />
+    <BrandIntro
+      v-if="showIntro"
+      @finish="finishIntro"
+    />
   </div>
+  
 </template>
+
+<script setup lang="ts">
+const { showIntro, introFinished, finishIntro } = useAppIntro()
+</script>

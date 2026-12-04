@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" fill="none">
+  <defs>
+    <linearGradient id="globe" x1="45" y1="31" x2="165" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8092F0"/>
+      <stop offset=".58" stop-color="#596FCE"/>
+      <stop offset="1" stop-color="#374DAA"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="62" y1="40" x2="133" y2="139" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#C9D1FF" stop-opacity=".22"/>
+    </linearGradient>
+    <filter id="card-shadow" x="170" y="12" width="337" height="174" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="5"/>
+      <feColorMatrix values="0 0 0 0 0.19 0 0 0 0 0.25 0 0 0 0 0.47 0 0 0 .16 0"/>
+      <feBlend in2="SourceGraphic" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+    <filter id="globe-shadow" x="18" y="22" width="177" height="177" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="globe-clip">
+      <circle cx="106" cy="106" r="67"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="106" cy="187" fill="#31478F" fill-opacity=".15" filter="url(#globe-shadow)" rx="66" ry="7"/>
+  <circle cx="106" cy="105" r="67" fill="url(#globe)"/>
+  <g clip-path="url(#globe-clip)">
+    <path d="M56 77c11-12 17-11 24-19 6-7 14-7 22-4l8 6 14-2 12 7-5 10 11 8-7 11-16 3-10 13-13 3-8-7-15 3-5-13-15-2-7-9 10-7ZM103 119l17 4 9 10-5 15-12 12-9-8-2-17-8-7 10-9Z" fill="#DAE1FF" fill-opacity=".84"/>
+    <path d="M39 106h134M106 39c20 17 30 40 30 67s-10 50-30 67M106 39c-20 17-30 40-30 67s10 50 30 67M45 73c18 11 39 16 61 16s43-5 61-16M45 139c18-11 39-16 61-16s43 5 61 16" stroke="url(#shine)" stroke-linecap="round" stroke-width="2"/>
+    <path d="M68 54c11-8 24-13 38-15" stroke="#fff" stroke-linecap="round" stroke-opacity=".58" stroke-width="4"/>
+  </g>
+  <circle cx="106" cy="105" r="67" stroke="#fff" stroke-opacity=".82" stroke-width="3"/>
+  <g filter="url(#card-shadow)">
+    <path d="M207 34c0-9 7-16 16-16h151c9 0 16 7 16 16v43c0 9-7 16-16 16h-88l-22 20V93h-41c-9 0-16-7-16-16V34Z" fill="#fff"/>
+    <path d="M227 47h17l8-10 8 10h17" stroke="#596FCE" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <text x="284" y="63" fill="#293A69" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="1">HELLO!</text>
+    <circle cx="360" cy="51" r="3" fill="#E5AE54"/>
+  </g>
+  <g transform="rotate(5 420 104)">
+    <rect x="352" y="91" width="139" height="48" rx="15" fill="#F3C66F"/>
+    <path d="m370 139-1 16 20-16" fill="#F3C66F"/>
+    <text x="376" y="122" fill="#3E3560" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1">¡HOLA!</text>
+    <circle cx="469" cy="108" r="4" fill="#fff" fill-opacity=".8"/>
+  </g>
+  <g transform="rotate(-4 319 157)">
+    <rect x="221" y="132" width="145" height="46" rx="15" fill="#E6E9FF"/>
+    <path d="m344 132 12-12 1 13" fill="#E6E9FF"/>
+    <text x="242" y="162" fill="#354889" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing=".8">BONJOUR</text>
+    <path d="M329 149h18" stroke="#7585D9" stroke-linecap="round" stroke-width="2"/>
+  </g>
+  <circle cx="198" cy="137" r="5" fill="#E5AE54"/>
+  <path d="m183 46 2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5 2.5-5.5Z" fill="#8494E7"/>
+  <circle cx="389" cy="165" r="3" fill="#8292E8"/>
+</svg>
