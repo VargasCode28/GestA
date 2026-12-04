@@ -105,8 +105,15 @@ También puedes generar una salida estática con:
 ```bash
 npm run generate
 ```
-
+<img width="1871" height="770" alt="Screenshot 2026-12-04 181508" src="https://github.com/user-attachments/assets/fa3cce35-6bbf-4c18-9f3b-d3156294191f" />
 <img width="1890" height="867" alt="Screenshot 2026-12-04 182049" src="https://github.com/user-attachments/assets/b804d6ba-8b0f-4642-b4ae-f8f91051cdde" />
 <img width="1916" height="857" alt="Screenshot 2026-12-04 182031" src="https://github.com/user-attachments/assets/88c47da1-8f49-4d30-90c2-1a0885037995" />
-<img width="1871" height="770" alt="Screenshot 2026-12-04 181508" src="https://github.com/user-attachments/assets/fa3cce35-6bbf-4c18-9f3b-d3156294191f" />
+
+
+<img width="1920" height="1210" alt="FireShot Capture 211 -  -  localhost" src="https://github.com/user-attachments/assets/49f5368c-c869-41c1-9c53-3a8be018fcbc" />
+
+
+<img width="1920" height="2201" alt="FireShot Capture 212 -  -  localhost" src="https://github.com/user-attachments/assets/a14d7b21-820e-4542-b8e9-4e210885a216" />
+
+<img width="1920" height="1586" alt="FireShot Capture 210 -  -  localhost" src="https://github.com/user-attachments/assets/690f34b5-5c3c-4e77-b17a-99450d2251ca" />
 
