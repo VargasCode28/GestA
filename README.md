@@ -112,8 +112,8 @@ npm run generate
 
 <img width="1920" height="1210" alt="FireShot Capture 211 -  -  localhost" src="https://github.com/user-attachments/assets/49f5368c-c869-41c1-9c53-3a8be018fcbc" />
 
+<img width="1920" height="1586" alt="FireShot Capture 210 -  -  localhost" src="https://github.com/user-attachments/assets/690f34b5-5c3c-4e77-b17a-99450d2251ca" />
 
 <img width="1920" height="2201" alt="FireShot Capture 212 -  -  localhost" src="https://github.com/user-attachments/assets/a14d7b21-820e-4542-b8e9-4e210885a216" />
 
-<img width="1920" height="1586" alt="FireShot Capture 210 -  -  localhost" src="https://github.com/user-attachments/assets/690f34b5-5c3c-4e77-b17a-99450d2251ca" />
 
