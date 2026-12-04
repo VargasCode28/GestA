@@ -105,3 +105,8 @@ También puedes generar una salida estática con:
 ```bash
 npm run generate
 ```
+
+<img width="1890" height="867" alt="Screenshot 2026-12-04 182049" src="https://github.com/user-attachments/assets/b804d6ba-8b0f-4642-b4ae-f8f91051cdde" />
+<img width="1916" height="857" alt="Screenshot 2026-12-04 182031" src="https://github.com/user-attachments/assets/88c47da1-8f49-4d30-90c2-1a0885037995" />
+<img width="1871" height="770" alt="Screenshot 2026-12-04 181508" src="https://github.com/user-attachments/assets/fa3cce35-6bbf-4c18-9f3b-d3156294191f" />
+
